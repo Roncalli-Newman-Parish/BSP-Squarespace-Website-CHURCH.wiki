@@ -25,7 +25,7 @@
 
 - **Resources and References**
   - [Resources Used for Project](Resources-Used-for-Project)
-  - [Custom CSS, Fonts, and Code Injection](Custom-CSS-and-Fonts-and-Code-Injection)
+  - [Custom CSS, Fonts, Plugins, and Code Injection](Custom-CSS-and-Fonts-and-Plugins-and-Code-Injection)
   - [Managing the Website Domain](Managing-the-Website-Domain)
   - [Squarespace References](Squarespace-References)
   - [Name.com Domain Management References](NameDotCom-Domain-Management-References)
