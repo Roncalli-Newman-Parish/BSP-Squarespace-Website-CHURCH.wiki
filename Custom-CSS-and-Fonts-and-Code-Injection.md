@@ -45,5 +45,11 @@ You can add custom HTML to the `Code Injection` page on the Squarespace website 
 <!-- end Font Awesome Library CDN -->
 ```
 
+**Important:** In the BSP Squarespace website, there is a plugin called `LightBox`. The plugin is stored in the files of this repository. To read about how this plugin is inserted and used in a Squarespace site, please reference the following links:
+
+- [Lightbox Purchase and Overview Page (already purchased for this project)](https://www.sqspthemes.com/plugins/p/ultimate-squarespace-lightbox-plugin)
+- [How to Create a Lightbox (Resource)](https://forum.squarespace.com/topic/247611-how-to-create-a-lightbox-with-text-and-image-team-bios-page/)
+- [Tutorial Video on Using Lightbox (2 minutes long)](https://www.youtube.com/watch?v=Y9eoDGDnuWs)
+
 ###### Code Injection Page Editors
 <img width="1380" alt="code-injection-example" src="https://github.com/user-attachments/assets/a77d7781-bc10-4e85-81dd-9de4c5347a3f" />
