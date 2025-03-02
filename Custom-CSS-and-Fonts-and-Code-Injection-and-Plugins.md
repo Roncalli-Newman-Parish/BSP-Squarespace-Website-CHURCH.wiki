@@ -55,3 +55,8 @@ You can add custom HTML to the `Code Injection` page on the Squarespace website 
 - [Lightbox Purchase and Overview Page (already purchased for this project)](https://www.sqspthemes.com/plugins/p/ultimate-squarespace-lightbox-plugin)
 - [How to Create a Lightbox (Resource)](https://forum.squarespace.com/topic/247611-how-to-create-a-lightbox-with-text-and-image-team-bios-page/)
 - [Tutorial Video on Using Lightbox (2 minutes long)](https://www.youtube.com/watch?v=Y9eoDGDnuWs)
+
+You can also download the files in this repository in order access the Lightbox `instructions.html` file (must be opened in a browser). This file will show you how to use and work with the Lightbox plugin in a given Squarespace project.
+
+###### Lightbox Plugin Instructions File
+<img width="1380" alt="lightbox-plugin-instructions" src="https://github.com/user-attachments/assets/195e3120-5c20-4703-8fda-68e4a98a9e50" />
