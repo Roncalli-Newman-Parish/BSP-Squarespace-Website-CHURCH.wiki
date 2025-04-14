@@ -6,7 +6,7 @@ The principle of backing up your code also applies to the Squarespace injection 
 
 ---
 
-You can add custom CSS to the `Custom CSS` page on the Squarespace website builder for BSP. You can add your custom CSS code to the editor on that page.
+You can add custom CSS to the `Pages/Website Tools/Custom CSS` page on the Squarespace website builder for BSP. You can add your custom CSS code to the editor on that page.
 
 ###### Custom CSS Page Editor
 <img width="1381" alt="custom-css-example" src="https://github.com/user-attachments/assets/3f731e58-6534-4575-8aa9-d17759872a37" />
